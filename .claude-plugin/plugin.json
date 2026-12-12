@@ -1,0 +1,8 @@
+{
+  "name": "kasseika",
+  "description": "地活研のAIエージェント向けスキル集",
+  "author": {
+    "name": "地域活性化総合研究所"
+  },
+  "homepage": "https://github.com/kasseika/agent-skills"
+}
