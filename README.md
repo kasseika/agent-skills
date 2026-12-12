@@ -4,6 +4,14 @@
 
 ## 導入
 
+### Claude Code（プラグインとして導入。更新は自動で反映）
+
+```
+/plugin install kasseika --marketplace kasseika/agent-skills
+```
+
+### その他のエージェント
+
 ```bash
 npx skills add kasseika/agent-skills
 ```

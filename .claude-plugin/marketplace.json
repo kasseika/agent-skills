@@ -1,0 +1,13 @@
+{
+  "name": "kasseika",
+  "owner": {
+    "name": "地域活性化総合研究所"
+  },
+  "plugins": [
+    {
+      "name": "kasseika",
+      "source": "./",
+      "description": "地活研のAIエージェント向けスキル集"
+    }
+  ]
+}
